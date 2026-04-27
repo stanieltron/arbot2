@@ -1,0 +1,7 @@
+node_modules
+*.csv
+*test.js
+a.json
+crl.txt
+crl2.txt
+yarn-error.log
